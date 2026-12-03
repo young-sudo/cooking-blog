@@ -3,3 +3,6 @@ _site/
 .sass-cache/
 vendor/
 Gemfile.lock
+
+# Photos on standby, not published
+cooking fotos/

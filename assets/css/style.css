@@ -7,7 +7,8 @@
   --line: #e2e2e2;
   --accent: #111111;
 
-  --font: "Lora", Georgia, "Times New Roman", serif;
+  --font: "Libre Baskerville", Baskerville, Georgia, serif;
+  /* Previous font: "Lora", Georgia, "Times New Roman", serif — also swap the Google Fonts link in _layouts/default.html */
 
   --shadow-rest: 0 4px 10px rgba(0, 0, 0, 0.12);
   --shadow-pressed: 0 1px 2px rgba(0, 0, 0, 0.10), inset 0 2px 6px rgba(0, 0, 0, 0.15);
@@ -45,9 +46,8 @@ img { display: block; max-width: 100%; }
 .site-title {
   margin: 0 0 1.5rem;
   font-size: clamp(1.9rem, 4vw, 2.75rem);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-weight: 400;
+  letter-spacing: normal;
 }
 .site-title a { text-decoration: none; }
 .site-rule {
@@ -116,8 +116,8 @@ a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 .category-name {
   font-size: clamp(1.6rem, 3vw, 2.25rem);
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-weight: 400;
+  letter-spacing: normal;
   line-height: 1.2;
 }
 .category-desc {
@@ -147,7 +147,7 @@ a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   gap: 0.75rem;
   margin: 0;
   font-size: 1.75rem;
-  font-weight: 600;
+  font-weight: 400;
 }
 .category-heading .shape,
 .recipe-title .shape { width: 22px; height: 22px; }
@@ -166,7 +166,7 @@ html:not(.js) .order-switch { display: none; }
   cursor: pointer;
   transition: color 150ms ease;
 }
-.order-label.is-active { color: var(--ink); font-weight: 600; }
+.order-label.is-active { color: var(--ink); font-weight: 400; }
 .switch {
   position: relative;
   width: 46px;
@@ -251,7 +251,7 @@ html:not(.js) .order-switch { display: none; }
 }
 .recipe-body h2 {
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 400;
   margin: 2rem 0 0.75rem;
   padding-bottom: 0.25rem;
   border-bottom: 2px solid var(--accent);
