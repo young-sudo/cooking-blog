@@ -43,6 +43,12 @@ img { display: block; max-width: 100%; }
   text-align: center;
   padding-top: 2.5rem;
 }
+.site-logo {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin: 0 auto 0.75rem;
+}
 .site-title {
   margin: 0 0 1.5rem;
   font-size: clamp(1.9rem, 4vw, 2.75rem);
@@ -104,18 +110,26 @@ a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   padding: 2rem;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 .category-card::before {
   content: "";
   position: absolute;
-  top: 2rem;
-  left: 2rem;
-  width: 48px;
-  height: 48px;
+  top: 1.5rem;
+  left: 1.5rem;
+  width: 28px;
+  height: 28px;
+}
+.category-icon {
+  width: 26%;
+  max-width: 84px;
+  height: auto;
+  margin-bottom: 1rem;
 }
 .category-name {
-  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 400;
   letter-spacing: normal;
   line-height: 1.2;
@@ -129,6 +143,7 @@ a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 760px) {
   .category-grid { grid-template-columns: 1fr; }
   .category-card { aspect-ratio: auto; min-height: 200px; }
+  .category-icon { width: 56px; }
 }
 
 /* ---------- Category page ---------- */

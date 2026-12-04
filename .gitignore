@@ -6,3 +6,6 @@ Gemfile.lock
 
 # Photos on standby, not published
 cooking fotos/
+
+# Windows download metadata
+*:Zone.Identifier
