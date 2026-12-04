@@ -97,7 +97,7 @@ _data/categories.yml  category names, colours and shapes
 _recipes/             one Markdown file per recipe
 _layouts/             page templates (default, category, recipe)
 _includes/            header and polaroid card snippets
-assets/css/style.css  all styling (colours and font at the top)
+assets/css/main.css  all styling (colours and font at the top)
 assets/js/sort.js     random order on load + A–Z / shuffle toggle on category pages
 assets/img/recipes/   recipe photos
 ```
